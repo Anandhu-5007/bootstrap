@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my project</title>
+    
+    <link rel="stylesheet" href="style.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+    <!--Navbar-->
+
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary --bs-danger-border-subtle fixed-top"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#" fw-bold>FoodPlanet</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#order">orders</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link menu" href="#">menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link chef" href="#">Chefs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link contact" href="#footer">contact</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-dark" type="submit">Book A Table</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <br /><br />
+    <!--carousal-->
+
+   <!--<section>
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="slidephotos.jpg"
+              class="slidphoto d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Chefs Special</h5>
+              <p>Differsnt varieties of cuisines</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="slidephotos-1.jpg"
+              class="slidphoto d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Dinning Area</h5>
+              <p>You can book your favourite area</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="slidephotos-3.jpg"
+              class="slidphoto d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Soup Bowl</h5>
+              <p>you can coustomise</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    <br />
+    <br />
+  -->
+    <section>
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="slidephotos.webp" class="slidphoto d-block w-100" alt="Chefs Special">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Chefs Special</h5>
+          <p>Different varieties of cuisines</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="slidephotos-1.webp" class="slidphoto d-block w-100" alt="Dining Area">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Dining Area</h5>
+          <p>You can book your favourite area</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="slidephotos-3.webp" class="slidphoto d-block w-100" alt="Soup Bowl">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Soup Bowl</h5>
+          <p>You can customise</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+
+    <!--order items-->
+
+    <div class="container" id="order">
+      <h1 class="text-center">Order food</h1>
+      <div  class="d-flex justify-content-center flex-wrap my-10">
+        <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem">
+            <!-- <div style="image-container">
+              <img
+                src="friendrice.jpg"
+                alt="..."
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div> -->
+            <div class="image-container">
+
+               <img src="friendrice.webp" class="card-img-top" alt="..." />
+             </div>
+            <div class="card-body">
+              <h5 class="card-title">Fried rice + Chilly Chikken</h5>
+              <p class="card-text">combo</p>
+              <a href="#" class="btn btn-primary">Rs :300</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem">
+            <div class="image-container">
+
+               <img src="see food.webp" class="card-img-top" alt="..." />
+             </div>
+
+            <div class="card-body">
+              <h5 class="card-title">Sea food Plate</h5>
+              <p class="card-text">chef special</p>
+              <a href="#" class="btn btn-primary">Rs :800</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" >
+          <div class="card" style="width: 18rem">
+             <div class="image-container">
+
+               <img src="meals.webp" class="card-img-top" alt="..." />
+             </div>
+            <div class="card-body">
+              <h5 class="card-title">Meals</h5>
+              <p class="card-text">5 star rating in delevery app</p>
+              <a href="#" class="btn btn-primary">Rs :190</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br /><br />
+
+      <div class="d-flex justify-content-center flex-wrap">
+        <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem">
+             <div class="image-container">
+
+            <img
+              src="biriyani.webp"
+              class="card-img-top"
+              alt="..."
+            />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Chicken Briyani</h5>
+              <p class="card-text">Best in town</p>
+              <a href="#" class="btn btn-primary">RS :200 </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem">
+            <div class="image-container">
+            <img
+              style="height: 333.84px"
+              src="mandi.webp"
+              class="card-img-top"
+              alt="..."
+            />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Chicken Mandi</h5>
+              <p class="card-text">fast moving</p>
+              <a href="#" class="btn btn-primary">Rs :250</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card" style="width: 18rem">
+            <div class="image-container">
+            <img
+              style="height: 333.84px"
+              src="shake.webp"
+              class="card-img-top"
+              alt="..."
+            />
+              </div>
+            <div class="card-body">
+              <h5 class="card-title">shake</h5>
+              <p class="card-text">coustomise</p>
+              <a href="#" class="btn btn-primary">click here</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br /><br />
+    <!--article-->
+    <article>
+      <div class="information">
+        <h3>
+          Waiting to sink your teeth into something delicious from FoodPlanet’s
+          menu?
+        </h3>
+        <br /><br />
+        <pre>
+   Whatever the reason—hunger pangs, midnight cravings, or just the urge to treat yourself—there’s only one thing to do: order your favorites online from the FoodPlanet website or our app!
+   We’re proud to be one of the most-loved fast-food destinations in the country, serving up happiness on a plate and in every delivery. And yes, we’ve been making taste buds happy for over 25 years now!
+
+   At FoodPlanet, we’ve got you covered with mouth-watering dishes that are absolute value for money. Breakfast, lunch, dinner, or even a quick snack between work
+   calls or classes—we have something for everyone, from kids to grown-ups. Our menu is packed with both vegetarian and non-vegetarian delights, 
+   irresistible value meals and gourmet specials, burgers and wraps, decadent desserts, and refreshing beverages—ready to tackle any level of hunger.
+
+   Dive into the FoodPlanet Indian Menu and tease your taste buds! From our Spicy Paneer Burger to the Zesty Chicken Wrap, from the famous Aloo Tikki Burger to 
+   our exclusive Gourmet Burger Collection—you’re spoiled for choice. Craving a hearty breakfast? Try our perfectly seasoned Egg Burger served with warm, buttery buns. 
+   Pair it with our signature coffee, and you’ve got a match made in heaven. And don’t miss one of our all-time favorites—Shake Shake Fries with spicy piri piri seasoning. 
+   The burst of desi spices and flavors will leave you wanting more.
+
+   When FoodPlanet first opened, we started with a simple menu—burgers, fries, and drinks. And even after all these years, sometimes nothing beats that classic combo. 
+   So go ahead—order your burger online and savor it bite by bite.
+
+   Ordering from FoodPlanet is quick and effortless:
+
+   1.Pick your cravings.
+
+   2.Choose add-ons, drinks, sides, and desserts.
+
+   3.Add to cart, make payment, and relax.
+    Your food will be on its way—fresh, hot, and ready to enjoy. You can even track your order in real time.
+
+  Online food delivery with FoodPlanet is more than just convenience—it’s a whole new way to enjoy your favorite meals. So, what are you waiting for? It’s FoodPlanet o’clock! Place your order now 
+  and let us do what we love most—delivering happiness straight to your door.
+    </pre
+        >
+      </div>
+    </article>
+
+    <!--footer-->
+    <div class="footerinfo">
+      <div class="container-fluid bg-warning">
+        <div class="row">
+          <div class="col-6">
+            <h1 class="text-white" id="footer">Food Planet Restaurant</h1>
+            <h4>kochi</h4>
+            <h4>kerala</h4>
+            <p>Tel :94826145</p>
+            <p>email :foodplanet@gmail.com</p>
+            <p>website :www.foodplanet.com</p>
+          </div>
+        </div>
+
+        <div class="flexabout">
+          <div class="logos-in-footer">
+            <div class="social">
+              <h5>social :</h5>
+            </div>
+            <div>
+              <a href="#" target="_blank">
+                <img class="img-logo" src="insta.webp" alt="Instagram logo" />
+              </a>
+            </div>
+
+            <div>
+              <a href="#" target="_blank">
+                <img class="img-logo" src="facebokk.webp" alt="Facebook Logo" />
+              </a>
+            </div>
+          </div>
+          <div class="about">
+            <h5>ABOUT :</h5>
+            <ul>
+              <a href="#" style="color: black; text-decoration: none"
+                ><li>About us</li>
+                <li>Careers</li></a
+              >
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--brootstrap js-->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+
+    
+  </body>
+</html>
